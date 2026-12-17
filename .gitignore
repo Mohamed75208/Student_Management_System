@@ -1,0 +1,14 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# ملفات المنصة المرفوعة (فيديوهات و PDF) ما تترفعش على GitHub
+App_Data/
+
+# إعدادات سرية: استخدم User Secrets أو متغيرات البيئة بدل ما تكتبها هنا
+appsettings.Production.json
+appsettings.Local.json
+secrets.json
